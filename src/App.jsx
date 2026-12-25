@@ -167,8 +167,8 @@ const premiumFeatures = [
 
 const androidOpenTestCards = [
   "Instalação pela Google Play",
-  "Feedback antes do lançamento oficial",
-  "Ideal para testar em celular e tablet Android"
+  "Disponível oficialmente para Android",
+  "Para celulares e tablets Android"
 ];
 
 const tabletHighlights = [
@@ -308,7 +308,7 @@ function AndroidTestButton({ className = "" }) {
       onClick={trackAndroidOpenTestClick}
       className={`inline-flex items-center justify-center gap-2 rounded-full border-2 border-[#2C1710] bg-white px-8 py-4 text-center font-black text-[#2C1710] shadow-[6px_6px_0_#2C1710] transition hover:-translate-y-0.5 hover:shadow-[8px_8px_0_#2C1710] ${className}`}
     >
-      Testar no Android
+      Baixar no Google Play
     </a>
   );
 }
@@ -670,13 +670,13 @@ export default function LandingPageRodizioBrinquedos() {
         <section id="android-teste" className="scroll-mt-28 border-b-2 border-[#2C1710] bg-[#CFE8D8]">
           <div className="mx-auto grid max-w-7xl gap-10 px-5 py-20 md:px-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
             <div>
-              <p className="mb-3 text-sm font-black uppercase tracking-[0.25em] text-[#2D8C75]">Teste aberto Android</p>
-              <h2 className="font-serif text-5xl font-black leading-tight md:text-6xl">Agora o Rodízio de Brinquedos também está chegando ao Android.</h2>
+              <p className="mb-3 text-sm font-black uppercase tracking-[0.25em] text-[#2D8C75]">Disponível no Android</p>
+              <h2 className="font-serif text-5xl font-black leading-tight md:text-6xl">O Rodízio de Brinquedos chegou ao Android!</h2>
               <p className="mt-6 text-xl font-medium leading-relaxed text-[#5F453A]">
-                Participe do teste aberto, experimente a versão Android e ajude a melhorar a experiência em celulares e tablets.
+                Organize os brinquedos, planeje as rodadas da semana e facilite a rotina da família também em celulares e tablets Android.
               </p>
               <p className="mt-5 rounded-3xl border-2 border-[#2C1710] bg-white px-5 py-4 text-base font-bold text-[#5F453A] shadow-[5px_5px_0_#2C1710]">
-                Entre pelo Google Play e ajude a testar a versão Android.
+                Baixe o aplicativo diretamente pelo Google Play. Não é necessário participar de um programa de testes.
               </p>
               <AndroidTestButton className="mt-8" />
             </div>
@@ -794,7 +794,7 @@ export default function LandingPageRodizioBrinquedos() {
             <CTAButton className="mt-8 w-full">Baixar na App Store <SvgIcon name="arrow-right" className="h-5 w-5" /></CTAButton>
             <AndroidTestButton className="mt-4 w-full" />
             <p className="mt-4 text-center text-sm font-bold text-[#5F453A]">
-              Teste aberto disponível no Android.
+              Disponível oficialmente no Google Play.
             </p>
           </div>
         </section>
